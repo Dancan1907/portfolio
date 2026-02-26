@@ -1,49 +1,48 @@
-import { Footer } from "../components/Footer";
-import { Header } from "../components/Header";
-import "./ContactPage.css";
-
 export function ContactPage() {
   return (
-      <>
-          <title>Contact - My Portfolio</title>
-          <div className="contact-page">
-        <h1>Contact Me</h1>
-        <p>
-          <p>
-            If you would like to get in touch, please feel free to reach out via
-            the following methods:
-          </p>
+    <>
+      <title>Contact - My Portfolio</title>
+      <div className="px-5 py-5 max-w-auto mx-auto text-center">
+        <h1 className="text-6xl mb-5">Contact Me</h1>
+        <p className="text-xl mb-5">
+          If you would like to get in touch, please feel free to reach out via
+          the following methods:
         </p>
-        <ul>
-          <li>
-            Email:{" "}
-            <a href="mailto:dancankalerwa@gmail.com">
+        <div>
+          <div className="">
+            <span className="text-2xl text-bold">Email:</span>{" "}
+            <a
+              href="mailto:dancankalerwa@gmail.com"
+              className="text-blue-500 text-xl"
+            >
               dancankalerwa@gmail.com
             </a>
-          </li>
-          <li>
-            LinkedIn:{" "}
+          </div>
+          <div>
+            <span className="text-2xl text-bold">Linkedin:</span>{" "}
             <a
               href="https://www.linkedin.com/in/dancan-kalerwa-7a3741297/"
               target="_blank"
               rel="noopener noreferrer"
+              className="text-blue-500 text-xl underline"
             >
               linkedin.com/in/dancan-kalerwa
             </a>
-          </li>
-          <li>
-            GitHub:{" "}
+          </div>
+          <div>
+            <span className="text-2xl text-bold">GitHub:</span>{" "}
             <a
               href="https://github.com/Dancan1907"
               target="_blank"
               rel="noopener noreferrer"
+              className="text-blue-500 text-xl underline"
             >
               github.com/Dancan1907
             </a>
-          </li>
-          <li>Phone: +254 113 683 038</li>
-        </ul>
           </div>
+          <div><span className="text-2xl text-bold">Phone:</span> +254 113683038</div>
+        </div>
+      </div>
     </>
   );
 }
